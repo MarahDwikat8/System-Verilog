@@ -1,0 +1,2 @@
+#e1(03Aug2025:16:21:32): source ./xcelium.d/env.d/env.history.03Aug2025_16_21_32
+s1(03Aug2025:16:21:32):  xrun -sv 1.sv 2.sv 

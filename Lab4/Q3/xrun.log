@@ -1,0 +1,35 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:24:08 EEST
+xrun
+	-sv
+	D.sv
+file: D.sv
+	module worklib.mailbox_example:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		mailbox_example
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.mailbox_example:sv <0x12999296>
+			streams:   6, words:  6952
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		          Instances  Unique
+		Modules:          1       1
+		Registers:        5       5
+		Initial blocks:   2       2
+		Parallel blocks:  1       1
+	Writing initial simulation snapshot: worklib.mailbox_example:sv
+Loading snapshot worklib.mailbox_example:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+Task1: Before put - value: 23, name: marah
+Task1: After put - value: 23, name: marah
+Task2: Before get
+Task2: After get - value: 23, name: marah
+xmsim: *W,RNQUIE: Simulation is complete.
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:24:09 EEST  (total: 00:00:01)

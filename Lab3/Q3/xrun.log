@@ -1,0 +1,64 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:22:48 EEST
+xrun
+	-sv
+	D.sv
+	T.sv
+file: D.sv
+	module worklib.DFF:sv
+		errors: 0, warnings: 0
+file: T.sv
+	module worklib.DFF_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		DFF_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.DFF:sv <0x09b31bdb>
+			streams:   2, words:   510
+		worklib.DFF_tb:sv <0x10d1adbb>
+			streams:   8, words:  9407
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           6       6
+		Scalar wires:        6       -
+		Always blocks:       1       1
+		Initial blocks:      2       2
+		Pseudo assignments:  5       -
+		Process Clocks:      1       1
+	Writing initial simulation snapshot: worklib.DFF_tb:sv
+Loading snapshot worklib.DFF_tb:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+Time	 clk clear preset d | Q
+0	 0    0     0      0 | x
+2	 0    1     0      0 | 0
+4	 0    0     0      0 | 0
+5	 1    0     0      0 | 0
+10	 0    0     0      0 | 0
+12	 0    0     1      0 | 1
+14	 0    0     0      0 | 1
+15	 1    0     0      0 | 0
+20	 0    0     0      0 | 0
+22	 0    0     0      1 | 0
+25	 1    0     0      1 | 1
+30	 0    0     0      1 | 1
+32	 0    0     0      0 | 1
+35	 1    0     0      0 | 0
+40	 0    0     0      0 | 0
+42	 0    0     0      1 | 0
+45	 1    0     0      1 | 1
+50	 0    0     0      1 | 1
+52	 0    1     1      1 | 0
+54	 0    0     0      1 | 0
+55	 1    0     0      1 | 1
+60	 0    0     0      1 | 1
+Simulation complete via $finish(1) at time 64 NS + 0
+./T.sv:51     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:22:49 EEST  (total: 00:00:01)

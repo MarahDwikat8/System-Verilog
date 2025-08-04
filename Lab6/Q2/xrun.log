@@ -1,0 +1,44 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:25:54 EEST
+xrun
+	-sv
+	D.sv
+	T.sv
+file: D.sv
+file: T.sv
+	module worklib.testbench:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		$unit_0x5b5d972a
+		testbench
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.testbench:sv <0x2183afee>
+			streams:   6, words:  8343
+		worklib.\$unit_0x5b5d972a :compilation_unit <0x212fa7a1>
+			streams:  12, words:  6189
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                    Instances  Unique
+		Modules:                    1       1
+		Registers:                 28      28
+		Initial blocks:             1       1
+		Parallel blocks:            1       1
+		Compilation units:          1       1
+		SV Class declarations:      1       1
+		SV Class specializations:   1       1
+	Writing initial simulation snapshot: worklib.testbench:sv
+Loading snapshot worklib.testbench:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+the result of add:12.000000
+the result of sub:8.000000
+the result of mul:20.000000
+the result of div:5.000000
+the result of power:100.000000
+xmsim: *W,RNQUIE: Simulation is complete.
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:25:55 EEST  (total: 00:00:01)

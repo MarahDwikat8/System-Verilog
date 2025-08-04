@@ -1,0 +1,50 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:21:32 EEST
+xrun
+	-sv
+	1.sv
+	2.sv
+file: 1.sv
+	module worklib.reg16bit:sv
+		errors: 0, warnings: 0
+file: 2.sv
+	module worklib.test_reg16bit:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		test_reg16bit
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.reg16bit:sv <0x6a872ebe>
+			streams:   4, words:  1846
+		worklib.test_reg16bit:sv <0x2e2a37fb>
+			streams:   3, words:  5619
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		              Instances  Unique
+		Modules:              2       2
+		Registers:           10      10
+		Scalar wires:         4       -
+		Vectored wires:       4       -
+		Always blocks:        1       1
+		Initial blocks:       2       2
+		Pseudo assignments:   1       -
+		Process Clocks:       1       1
+	Writing initial simulation snapshot: worklib.test_reg16bit:sv
+Loading snapshot worklib.test_reg16bit:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./2.sv, line = 31, pos = 12
+           Scope: test_reg16bit
+            Time: 0 FS + 0
+
+Read from address 0: b1b1
+Read from address 1: a2a2
+Read after reset from address 0: 0000
+Simulation complete via $finish(1) at time 70 NS + 0
+./2.sv:75     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:21:32 EEST  (total: 00:00:00)

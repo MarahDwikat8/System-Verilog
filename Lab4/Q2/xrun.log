@@ -1,0 +1,35 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:23:58 EEST
+xrun
+	-sv
+	D.sv
+file: D.sv
+	module worklib.semaphore_example:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		semaphore_example
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.semaphore_example:sv <0x4ce60438>
+			streams:   5, words:  7269
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		          Instances  Unique
+		Modules:          1       1
+		Registers:        3       3
+		Initial blocks:   1       1
+		Parallel blocks:  1       1
+	Writing initial simulation snapshot: worklib.semaphore_example:sv
+Loading snapshot worklib.semaphore_example:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+writing data :bb to the memory at time 0
+Finished writing data :bb to the memory at time 5
+Reading memory at time 5
+Read data: bb from memory at time 10
+xmsim: *W,RNQUIE: Simulation is complete.
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:23:58 EEST  (total: 00:00:00)

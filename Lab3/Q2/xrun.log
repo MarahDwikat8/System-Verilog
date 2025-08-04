@@ -1,0 +1,48 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:22:40 EEST
+xrun
+	-sv
+	D.sv
+	T.sv
+file: D.sv
+	module worklib.FullAdder1:sv
+		errors: 0, warnings: 0
+file: T.sv
+	module worklib.FullAdder1_tb:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		FullAdder1_tb
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.FullAdder1:sv <0x6fc340e3>
+			streams:   1, words:   402
+		worklib.FullAdder1_tb:sv <0x0d288c3d>
+			streams:   7, words:  9171
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           8       8
+		Scalar wires:        3       -
+		Vectored wires:      4       -
+		Always blocks:       1       1
+		Initial blocks:      1       1
+		Pseudo assignments:  5       -
+	Writing initial simulation snapshot: worklib.FullAdder1_tb:sv
+Loading snapshot worklib.FullAdder1_tb:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+Time	 a	 b	 cin	 | sum	 cout
+------------------------------------------------
+0	 3	 2	 0	 | 5	 0
+10	 7	 8	 0	 | f	 0
+20	 f	 1	 0	 | 0	 1
+30	 a	 5	 1	 | 0	 1
+40	 0	 0	 1	 | 1	 0
+Simulation complete via $finish(1) at time 50 NS + 0
+./T.sv:44     $finish;
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:22:40 EEST  (total: 00:00:00)

@@ -1,0 +1,50 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:20:27 EEST
+xrun
+	-sv
+	1.sv
+	2.sv
+file: 1.sv
+	module worklib.slsr:sv
+		errors: 0, warnings: 0
+file: 2.sv
+	module worklib.testslsr:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		testslsr
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.slsr:sv <0x03f5e5b9>
+			streams:   2, words:   752
+		worklib.testslsr:sv <0x0702d0b8>
+			streams:   3, words:  4058
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           8       8
+		Scalar wires:        4       -
+		Vectored wires:      3       -
+		Always blocks:       1       1
+		Initial blocks:      2       2
+		Pseudo assignments:  1       -
+		Process Clocks:      1       1
+	Writing initial simulation snapshot: worklib.testslsr:sv
+Loading snapshot worklib.testslsr:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,DVEXACC: some objects excluded from $dumpvars due to access restrictions, use +access+r on command line for access to all objects.
+            File: ./2.sv, line = 39, pos = 16
+           Scope: testslsr
+            Time: 0 FS + 0
+
+After loading din: Q = 11111111
+After shift left: Q = 11111110
+After shift right: Q = 01111111
+Simulation complete via $finish(1) at time 40 NS + 0
+./2.sv:60         $finish; 
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:20:27 EEST  (total: 00:00:00)

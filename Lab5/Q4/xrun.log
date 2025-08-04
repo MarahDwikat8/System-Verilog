@@ -1,0 +1,53 @@
+xrun(64): 24.03-s007: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	24.03-s007: Started on Aug 03, 2025 at 16:24:31 EEST
+xrun
+	-sv
+	D.sv
+	T.sv
+file: D.sv
+file: T.sv
+	module worklib.testbench:sv
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		$unit_0x5b5d972a
+		testbench
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.testbench:sv <0x10ccee1e>
+			streams:   1, words:  7096
+		worklib.\$unit_0x5b5d972a :compilation_unit <0x3d4ea6ee>
+			streams:   6, words:  2413
+		worklib.\$unit_0x5b5d972a :compilation_unit <0x7c5f93bb>
+			streams:   6, words:  2421
+		worklib.\$unit_0x5b5d972a :compilation_unit <0x0e65f2af>
+			streams:  11, words:  3284
+		worklib.\$unit_0x5b5d972a :compilation_unit <0x3f375914>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                    Instances  Unique
+		Modules:                    1       1
+		Registers:                 22      23
+		Initial blocks:             2       2
+		Compilation units:          1       1
+		SV Class declarations:      3       3
+		SV Class specializations:   3       3
+	Writing initial simulation snapshot: worklib.testbench:sv
+Loading snapshot worklib.testbench:sv .................... Done
+xcelium> source /usr/cadence/installs/xcelium/XCELIUM2403/tools/xcelium/files/xmsimrc
+xcelium> run
+Initial data: 01010110
+Data after loading: 11110000
+Initial data (SLR): 11001100
+Data after ShiftLeft: 10011000
+Initial data (SRR): 11001100
+Data after ShiftRight: 01100110
+Total instances of Reg:           3
+Count via SLR: 3
+Count via SRR: 3
+xmsim: *W,RNQUIE: Simulation is complete.
+xcelium> exit
+TOOL:	xrun(64)	24.03-s007: Exiting on Aug 03, 2025 at 16:24:31 EEST  (total: 00:00:00)
